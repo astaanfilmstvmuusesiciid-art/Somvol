@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Somvol",
+    "slug": "somvol",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#101018",
+    "android": {
+      "package": "com.somvol.app",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EXPO_PROJECT_ID"
+      }
+    }
+  }
+}
